@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solitario 2048</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top-bar">
+    <h1>Solitario 2048</h1>
+    <div class="stats">
+      <div class="score-box">
+        <span class="label">Puntos</span>
+        <span id="score">0</span>
+      </div>
+      <button id="reset-btn">Reiniciar</button>
+    </div>
+  </header>
+
+  <main class="game-wrapper">
+
+    <section class="deck-area">
+      <span class="label">Carta actual</span>
+      <div id="deck-card" class="card"></div>
+    </section>
+
+    <section id="board" class="board">
+      <div class="column" data-col="0"><div class="stack" id="stack-0"></div></div>
+      <div class="column" data-col="1"><div class="stack" id="stack-1"></div></div>
+      <div class="column" data-col="2"><div class="stack" id="stack-2"></div></div>
+      <div class="column" data-col="3"><div class="stack" id="stack-3"></div></div>
+    </section>
+
+  </main>
+
+  <footer class="bg-white dark:bg-gray-800 text-center py-4 border-t border-gray-200 dark:border-gray-700 text-sm">
+        <p>&copy; 2026 - UCAB Ingeniería en Informática</p>
+  </footer>
+
+
+  <div id="game-over-overlay" class="overlay hidden">
+    <div class="overlay-content">
+      <h2>¡Juego Terminado!</h2>
+      <p>Una columna se llenó y ya no puede fusionarse más.</p>
+      <p>Puntuación final: <span id="final-score">0</span></p>
+      <button id="reset-btn-2">Volver a Jugar</button>
+    </div>
+  </div>
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
